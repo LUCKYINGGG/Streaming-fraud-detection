@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="450" viewBox="0 0 1120 450" role="img" aria-labelledby="title desc">
+  <title id="title">IEEE-CIS transaction counts and fraud rates by replay week</title>
+  <desc id="desc">Volume peaks in week three at 35,701 payments. Week five has the lowest volume at 24,539 payments and the highest share labeled as fraud at 3.62 percent.</desc>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #16324b; font-variant-numeric: tabular-nums; }
+    .heading { font-size: 24px; font-weight: 700; }
+    .week { font-size: 21px; font-weight: 600; }
+    .value { font-size: 21px; font-weight: 700; }
+    .axis text { font-size: 18px; fill: #486179; text-anchor: middle; }
+    .axis path { stroke: #ccdae6; stroke-width: 1.25; }
+  </style>
+  <rect width="1120" height="450" rx="18" fill="#f3f7fb"/>
+  <text x="34" y="54" class="heading">Replay</text>
+  <text x="178" y="54" class="heading">Transactions per week</text>
+  <text x="674" y="54" class="heading">Share labeled as fraud</text>
+  <g class="axis">
+    <path d="M178 112 V418 M674 112 V418"/>
+    <text x="178" y="99">0</text>
+    <text x="674" y="99">0%</text>
+    <path d="M267.5 112 V418 M754 112 V418"/>
+    <text x="267.5" y="99">10k</text>
+    <text x="754" y="99">1%</text>
+    <path d="M357 112 V418 M834 112 V418"/>
+    <text x="357" y="99">20k</text>
+    <text x="834" y="99">2%</text>
+    <path d="M446.5 112 V418 M914 112 V418"/>
+    <text x="446.5" y="99">30k</text>
+    <text x="914" y="99">3%</text>
+    <path d="M536 112 V418 M994 112 V418"/>
+    <text x="536" y="99">40k</text>
+    <text x="994" y="99">4%</text>
+  </g>
+  <g transform="translate(0 144)">
+    <title>Days 1–7 · 27,596 payments, 804 labeled fraud (2.91%)</title>
+    <text x="34" y="7" class="week">Days 1–7</text>
+    <rect x="178" y="-12" width="246.98" height="24" rx="3" fill="#3569ad"/>
+    <text x="436.98" y="7" class="value">27,596</text>
+    <rect x="674" y="-12" width="233.08" height="24" rx="3" fill="#087766"/>
+    <text x="919.08" y="7" class="value">2.91%</text>
+  </g>
+  <g transform="translate(0 206)">
+    <title>Days 8–14 · 28,463 payments, 717 labeled fraud (2.52%)</title>
+    <text x="34" y="7" class="week">Days 8–14</text>
+    <rect x="178" y="-12" width="254.74" height="24" rx="3" fill="#3569ad"/>
+    <text x="444.74" y="7" class="value">28,463</text>
+    <rect x="674" y="-12" width="201.52" height="24" rx="3" fill="#087766"/>
+    <text x="887.52" y="7" class="value">2.52%</text>
+  </g>
+  <g transform="translate(0 268)">
+    <title>Days 15–21 · 35,701 payments, 869 labeled fraud (2.43%)</title>
+    <text x="34" y="7" class="week">Days 15–21</text>
+    <rect x="178" y="-12" width="319.52" height="24" rx="3" fill="#3569ad"/>
+    <text x="509.52" y="7" class="value">35,701</text>
+    <rect x="674" y="-12" width="194.73" height="24" rx="3" fill="#087766"/>
+    <text x="880.73" y="7" class="value">2.43%</text>
+  </g>
+  <g transform="translate(0 330)">
+    <title>Days 22–28 · 34,906 payments, 724 labeled fraud (2.07%)</title>
+    <text x="34" y="7" class="week">Days 22–28</text>
+    <rect x="178" y="-12" width="312.41" height="24" rx="3" fill="#3569ad"/>
+    <text x="502.41" y="7" class="value">34,906</text>
+    <rect x="674" y="-12" width="165.93" height="24" rx="3" fill="#087766"/>
+    <text x="851.93" y="7" class="value">2.07%</text>
+  </g>
+  <g transform="translate(0 392)">
+    <title>Days 29–35 · 24,539 payments, 889 labeled fraud (3.62%)</title>
+    <text x="34" y="7" class="week">Days 29–35</text>
+    <rect x="178" y="-12" width="219.62" height="24" rx="3" fill="#3569ad"/>
+    <text x="409.62" y="7" class="value">24,539</text>
+    <rect x="674" y="-12" width="289.82" height="24" rx="3" fill="#087766"/>
+    <text x="975.82" y="7" class="value">3.62%</text>
+  </g>
+</svg>

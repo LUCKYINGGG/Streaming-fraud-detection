@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480" role="img" aria-labelledby="title desc">
+  <title id="title">Streaming fraud detection system design</title>
+  <desc id="desc">The simulator sends a payment for scoring at arrival and releases the outcome separately after a delay. SQLite stores features, original decisions and outcomes. Eligible examples feed periodic retraining. An accepted model scores future payments. Reporting reads the decision history.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#40607a"/>
+    </marker>
+    <marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#087766"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; text-anchor: middle; fill: #16324b; }
+      .name { font-weight: 700; font-size: 24px; }
+      .detail { font-size: 19px; fill: #405b71; }
+      .link { font-weight: 600; font-size: 18px; fill: #35546d; }
+      .loop { fill: #076b5c; }
+      .arrow { fill: none; stroke: #40607a; stroke-width: 2.5; marker-end: url(#arrow); }
+      .return { fill: none; stroke: #087766; stroke-width: 2.5; marker-end: url(#green); }
+    </style>
+  </defs>
+  <rect width="1120" height="480" rx="18" fill="#f3f7fb"/>
+  <g stroke-width="1.5">
+    <rect x="30" y="95" width="274" height="134" rx="14" fill="#dfecfe" stroke="#99b9e8"/>
+    <rect x="423" y="95" width="274" height="134" rx="14" fill="#ffffff" stroke="#b7c9d9"/>
+    <rect x="816" y="95" width="274" height="134" rx="14" fill="#ffffff" stroke="#b7c9d9"/>
+    <rect x="423" y="321" width="274" height="130" rx="14" fill="#def3ed" stroke="#8dcbbd"/>
+    <rect x="816" y="321" width="274" height="130" rx="14" fill="#ffffff" stroke="#b7c9d9"/>
+  </g>
+  <path class="arrow" stroke-dasharray="7 6" d="M167 95 V63 Q167 49 181 49 H939 Q953 49 953 63 V92"/>
+  <rect x="398" y="29" width="324" height="40" rx="20" fill="#f3f7fb"/>
+  <text class="link" x="560" y="55">Outcome released after a delay</text>
+  <path class="arrow" d="M304 162 H420"/>
+  <text class="link" x="363" y="149">Payment</text>
+  <path class="arrow" d="M697 162 H813"/>
+  <text class="link" x="756" y="149">Decision</text>
+  <path class="arrow" d="M976 229 V318"/>
+  <text class="link" x="1035" y="282">History</text>
+  <path class="return" d="M860 229 V262 Q860 275 847 275 H770 Q757 275 757 288 V373 Q757 386 744 386 H700"/>
+  <text class="link loop" x="800" y="263">Labeled data</text>
+  <path class="return" d="M560 321 V232"/>
+  <text class="link loop" x="468" y="282">Accepted model</text>
+  <text class="name" x="167" y="136">Simulator</text>
+  <text class="detail" x="167" y="171">Replays transactions</text>
+  <text class="detail" x="167" y="196">on a virtual clock</text>
+  <text class="name" x="560" y="136">Fraud detection</text>
+  <text class="detail" x="560" y="171">Scores payments and</text>
+  <text class="detail" x="560" y="196">flags high-risk cases</text>
+  <text class="name" x="953" y="136">SQLite</text>
+  <text class="detail" x="953" y="171">Stores features, scores,</text>
+  <text class="detail" x="953" y="196">decisions and outcomes</text>
+  <text class="name loop" x="560" y="361">Periodic retraining</text>
+  <text class="detail" x="560" y="394">Validates a candidate</text>
+  <text class="detail" x="560" y="419">against the active model</text>
+  <text class="name" x="953" y="361">Reporting</text>
+  <text class="detail" x="953" y="394">Tracks review volume,</text>
+  <text class="detail" x="953" y="419">misses and latency</text>
+  <path d="M51 351 H99" stroke="#40607a" stroke-width="2.5"/>
+  <path d="M51 386 H99" stroke="#40607a" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <path d="M51 421 H99" stroke="#087766" stroke-width="2.5"/>
+  <g class="detail">
+    <text class="detail" style="text-anchor:start" x="115" y="357">Scoring and reporting</text>
+    <text class="detail" style="text-anchor:start" x="115" y="392">When confirmed</text>
+    <text class="detail loop" style="text-anchor:start" x="115" y="427">At a checkpoint</text>
+  </g>
+</svg>
